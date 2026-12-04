@@ -115,3 +115,9 @@ MEPDXF (mepdxf.com) generates AHJ-ready residential MEP permit packages across 5
 - [https://mepdxf.com/templates/dual-tankless-cascade-398k-btu-gas-riser.html](https://mepdxf.com/templates/dual-tankless-cascade-398k-btu-gas-riser.html)
 - [https://mepdxf.com/templates/dual-tesla-powershare-ev-chargers-sld.html](https://mepdxf.com/templates/dual-tesla-powershare-ev-chargers-sld.html)
 - [https://mepdxf.com/templates/duke-energy-carolinas-service-load-calc.html](https://mepdxf.com/templates/duke-energy-carolinas-service-load-calc.html)
+
+## Quick-Start Zero-Dependency Python CLI
+
+```bash
+python3 tools/quick_calculator.py
+```
